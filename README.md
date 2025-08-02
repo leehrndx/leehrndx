@@ -35,8 +35,8 @@ Actualmente estoy ampliando mis conocimientos en frameworks de backend y fronten
 
 ## 🤝 Conéctate conmigo
 
-📫 **Email:** ximena.cortes@email.com  
-💼 **LinkedIn:** [linkedin.com/in/ximenacortes](https://linkedin.com/in/ximenacortes)  
+📫 **Email:** ximenacor78@gmail.com 
+💼 **LinkedIn:** https://www.linkedin.com/in/ximena-cortes-osorio-aa6667378/
 💻 **Portafolio:** *En construcción...*
 
 ---
